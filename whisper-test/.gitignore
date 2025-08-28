@@ -1,0 +1,27 @@
+# Virtual environments
+tts-venv-final/
+venv/
+__pycache__/
+vosk/
+*.pyc
+
+
+# Large model files
+*.zip
+vosk-model*/
+
+# Audio files
+*.m4a
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Temporary files
+tempCodeRunnerFile.*
+output.*
+
+# OS files
+.DS_Store
+Thumbs.db
+vosk-model-small-en-us-0.22
